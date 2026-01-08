@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_introduction">
+    <title>Introduction</title>
+    <shortdesc></shortdesc>
+    <conbody>
+        <p otherprops="draft">OK button</p>
+        <!--Prasanth: Please make the button name as captial letters--> 
+        <!--Harish: update the comment as suggested--> 
+
+    </conbody>
+</concept>
